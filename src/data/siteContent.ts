@@ -340,7 +340,7 @@ export const shippingInfo = {
 };
 
 export const seoDefaults = {
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.septicsure.example", // VERIFY BEFORE LAUNCH: set NEXT_PUBLIC_SITE_URL
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.septicsure.example", // VERIFY BEFORE LAUNCH: set NEXT_PUBLIC_SITE_URL
   defaultTitle: "Septic Sure — Bio-Active Septic Tank Treatment Powder",
   titleTemplate: "%s | Septic Sure",
   defaultDescription:
