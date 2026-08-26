@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "septic-sure-dev",
+      "runtimeExecutable": "C:\\Users\\karen\\AppData\\Local\\nodejs-portable\\node-v22.14.0-win-x64\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\karen\\Downloads\\septic\\node_modules\\next\\dist\\bin\\next",
+        "dev"
+      ],
+      "port": 3000
+    }
+  ]
+}
